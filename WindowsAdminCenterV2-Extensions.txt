@@ -1,0 +1,52 @@
+WAC v2 default feed - https://aka.ms/wac-public-extensions
+C:\ProgramData\WindowsAdminCenter\Extensions
+C:\ProgramData\WindowsAdminCenter\Plugins
+
+WAC v2 - default extensions
+Files & file sharing                                5.3.4
+Firewall                                            5.3.4
+Local users & groups                                5.2.7
+Network ATC                                         5.2.8
+Network Controller tools and SDN Virtual networks   5.3.6
+Networks                                            5.3.4
+Packet monitoring                                   5.2.7
+Performance Monitor                                 4.24.0
+PowerShell                                          5.2.7
+Processes                                           5.2.7
+Registry                                            5.2.7
+Remote Desktop                                      5.2.7
+Roles & features                                    5.2.7
+Scheduled tasks                                     5.1.8
+SDN Gateway connections                             5.3.6
+SDN infrastructure                                  5.2.8
+SDN Load balancers                                  5.2.8
+SDN Logical networks                                5.3.6
+SDN Network security groups                         4.1.0
+SDN Route tables                                    5.2.8
+Security                                            5.3.5
+Server Manager and Computer Management              5.3.6
+Services                                            5.2.7
+Storage                                             5.3.5
+Storage Migration Service                           5.2.8
+Storage Replica                                     5.1.9
+System Insights                                     5.2.7
+Updates                                             5.2.5
+Virtual machines and switches                       6.2.6
+Windows LAPS                                        4.1.0
+
+
+WAC v2 - Available extensions
+Active Directory                                        0.86.0
+Azure Kubernetes Service                                4.19.0
+Containers                                              4.0.1
+DataON MUST Visibility, Monitoring, and Management Tool 4.1.10
+Dell APEX Cloud Platform                                3.0.5
+Dell OpenManage Integration                             3.5.0
+DHCP                                                    2.84.0
+DNS                                                     2.76.0
+GPUs                                                    5.2.17
+Lenovo XClarity Integrator                              5.1.1
+NEC ESMPRO                                              1.1.5
+NetApp Shift Toolkit (Preview)                          1.0.2
+Pure Storage FlashArray                                 1.1.131
+VM Conversion (Preview)                                 1.13.7

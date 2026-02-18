@@ -1,0 +1,89 @@
+WAC v1 default feed - https://aka.ms/sme-extension-catalog-feed
+C:\ProgramData\Server Management Experience\Extensions
+C:\ProgramData\Server Management Experience\Plugins
+
+WAC v1 - default extensions
+Apps & features                                                 4.10.0
+Azure Backup                                                    2.31.0
+Azure File Sync                                                 4.15.0
+Azure hybrid center                                             4.12.0
+Azure Kubernetes Service                                        4.11.0
+Certificates                                                    4.10.2
+Cluster Creation                                                4.3.0
+Cluster Manager                                                 4.20.0
+Developer Guide                                                 4.174.0
+Devices                                                         4.10.2
+Diagnostics                                                     0.0.10
+Events                                                          4.11.1
+Failover cluster tools                                          4.18.0
+Files & file sharing                                            4.14.0
+Firewall                                                        4.10.0
+GPUs                                                            4.12.0
+Hardware Manager for Azure Stack HCI (Microsoft Hardware Only)  1.62.0
+Local users & groups                                            4.10.0
+Microsoft Defender for Cloud                                    3.0.1
+Network ATC                                                     3.18.0
+Network Controller tools and SDN Virtual networks               3.12.0
+Networks                                                        4.11.0
+Packet monitoring                                               4.10.0
+Performance Monitor                                             4.11.0
+PowerShell                                                      4.11.0
+Processes                                                       4.13.0
+Registry                                                        4.10.0
+Remote Desktop                                                  4.21.0
+Remote Support                                                  1.0.8
+Roles & features                                                4.13.0
+Scheduled tasks                                                 4.10.0
+SDN Gateway connections                                         3.17.0
+SDN infrastructure                                              3.8.0
+SDN Load balancers                                              3.21.0
+SDN Logical networks                                            3.12.0
+SDN Network security groups                                     3.11.0
+SDN Route tables                                                3.3.0
+Security                                                        4.7.0
+Server Manager and Computer Management                          4.20.0
+Services                                                        4.11.2
+Storage                                                         4.11.0
+Storage Migration Service                                       4.15.0
+Storage Replica                                                 4.8.0
+System Insights                                                 4.6.0
+Updates                                                         4.16.0
+
+
+WAC v1 - Available extensions
+Active Directory                                            0.86.0
+Advantech IPMI Management (Preview)                         0.1.2
+Azure Cloud Shell (Preview)                                 1.10.0
+Azure Extended Network                                      2.15.0
+BiitOps Changes                                             2.0.26
+BiitOps Inventory                                           1.0.10
+Configuration Manager Client (Preview)                      1.2.5   Ken Wygant (Microsoft CE)   
+Configuration Manager Client Tools (Preview)                1.5.0   Ken Wygant (Microsoft CSA-E)
+Containers                                                  2.29.0
+DataON MUST Pro                                             3.2.6
+DataON MUST Visibility, Monitoring, and Management Tool     4.1.8
+Dell APEX Cloud Platform                                    2.2.0
+Dell OpenManage Integration                                 3.2.1
+Dell PowerPath                                              2.0.0
+Dell PowerStore Manager                                     1.0.1
+DHCP (Preview)                                              0.9.3
+DNS                                                         2.75.0
+Fujitsu ServerView® Health                                  2.0.2
+Fujitsu ServerView® RAID                                    2.0.3
+FUJITSU Software Infrastructure Manager                     1.0.1
+HPE Azure Stack HCI Cluster Deployment and Update Snap-In   1.4.1
+HPE OneView WAC Extension                                   1.1.3
+HPE Server and Azure Stack HCI WAC Extensions               1.9.1
+HPE Storage                                                 1.1.30
+Intel® Server Debug and Provisioning Tool                   1.0.0
+Lenovo XClarity Integrator                                  4.7.1
+Marvell QLogic Fibre Channel QConvergeConsole Extension     2.4.0
+msft.iis.iis-management                                     0.2.7000909
+NEC ESMPRO                                                  1.1.4
+Pure Storage FlashArray                                     1.0.61
+QCT Management Suite                                        2.6.0
+SDN Public IP addresses (Preview)                           2.3.0
+secureguard blazics Updates                                 1.1.1
+Security (Preview)                                          0.42.0
+Thomas-Krenn.AG | Driver & Firmware Updates                 1.1.1
+Thomas-Krenn.AG | S2D Micro-Cluster                         1.2.1
