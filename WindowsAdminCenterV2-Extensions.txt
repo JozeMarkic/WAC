@@ -2,12 +2,23 @@ WAC v2 default feed - https://aka.ms/wac-public-extensions
 C:\ProgramData\WindowsAdminCenter\Extensions
 C:\ProgramData\WindowsAdminCenter\Plugins
 
-WAC v2 - default extensions
+WAC v2 - default extensions (v2511)
+Apps & features                                     5.2.7
+Azure Backup                                        3.2.7
+Azure File Sync                                     5.1.8
+Azure hybrid center                                 5.1.8
+Certificates                                        5.2.8
+Cluster Creation                                    5.1.8
+Cluster Manager                                     5.1.10
+Developer Guide                                     6.4.4
+Devices                                             5.2.7
+Events                                              5.3.5
+Failover cluster tools                              5.1.9
 Files & file sharing                                5.3.4
 Firewall                                            5.3.4
 Local users & groups                                5.2.7
 Network ATC                                         5.2.8
-Network Controller tools and SDN Virtual networks   5.3.6
+Network Controller tools and SDN Virtual networks   5.2.8
 Networks                                            5.3.4
 Packet monitoring                                   5.2.7
 Performance Monitor                                 4.24.0
@@ -17,10 +28,10 @@ Registry                                            5.2.7
 Remote Desktop                                      5.2.7
 Roles & features                                    5.2.7
 Scheduled tasks                                     5.1.8
-SDN Gateway connections                             5.3.6
+SDN Gateway connections                             5.2.8
 SDN infrastructure                                  5.2.8
 SDN Load balancers                                  5.2.8
-SDN Logical networks                                5.3.6
+SDN Logical networks                                5.2.8
 SDN Network security groups                         4.1.0
 SDN Route tables                                    5.2.8
 Security                                            5.3.5
@@ -31,13 +42,14 @@ Storage Migration Service                           5.2.8
 Storage Replica                                     5.1.9
 System Insights                                     5.2.7
 Updates                                             5.2.5
-Virtual machines and switches                       6.2.6
+Virtual machines and switches                       6.0.14
 Windows LAPS                                        4.1.0
 
 
-WAC v2 - Available extensions
+WAC v2 - Available extensions (v2511)
 Active Directory                                        0.86.0
 Azure Kubernetes Service                                4.19.0
+Cluster Manager                                         5.2.6 - Update for installed version
 Containers                                              4.0.1
 DataON MUST Visibility, Monitoring, and Management Tool 4.1.10
 Dell APEX Cloud Platform                                3.0.5
@@ -48,5 +60,9 @@ GPUs                                                    5.2.17
 Lenovo XClarity Integrator                              5.1.1
 NEC ESMPRO                                              1.1.5
 NetApp Shift Toolkit (Preview)                          1.0.2
+Network Controller tools and SDN Virtual networks       5.3.6 - Update for installed version
 Pure Storage FlashArray                                 1.1.131
+SDN Gateway connections                                 5.3.6 - Update for installed version
+SDN Logical networks                                    5.3.6 - Update for installed version
+Virtual machines and switches                           6.2.6 - Update for installed version
 VM Conversion (Preview)                                 1.13.7
